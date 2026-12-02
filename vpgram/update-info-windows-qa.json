@@ -4,7 +4,7 @@
   "architecture": "x64",
   "version": "6.11.0",
   "version_code": 6011000,
-  "url": "https://storage.uubb.website/vpgram-desktop/vpgram-setup-x64.6.11.0.20261126T125808Z-c3db18e81e2d-api-custom-8243ea68.exe",
-  "sha256": "25736c09018214c0d7b48256cad2b153ad090935dc512d8cea39999b5957deb1",
-  "size": 86850648
+  "url": "https://storage.uubb.website/vpgram-desktop/vpgram-setup-6.11.0.exe",
+  "sha256": "dcec42400ff1c3bfcc43f24626c0f35e2e686bd9812fe130ccfb4561f660b0e4",
+  "size": 86845520
 }
