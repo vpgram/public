@@ -1,8 +1,8 @@
-{                                                                                                                                                                                    
-      "version": "12.7.0",                                                                                                                                                             
-      "version_code": 6556,                                                                                                                                                            
-      "file_url": "https://l.vpnn.io/vgram",
-      "update_page_url": "https://vpgram.website/landing/#download", 
-      "changelog": "Теперь vpGram работает даже при ограничениях мобильного интернета: приложение само замечает «белые списки» и переключается на подходящее подключение.",                                                                                                                                                                   
-      "is_required": false                                                                                                                                                              
-  }                  
+{
+  "version": "12.7.1",
+  "version_code": 6557,
+  "file_url": "https://l.vpnn.io/vgram",
+  "update_page_url": "https://vpgram.website/landing/#download",
+  "changelog": "Теперь vpGram работает даже при ограничениях мобильного интернета: приложение само замечает «белые списки» и переключается на подходящее подключение.",
+  "is_required": false
+}               
